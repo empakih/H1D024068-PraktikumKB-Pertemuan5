@@ -8,5 +8,4 @@ Aplikasi sederhana berbasis Python untuk mendiagnosa penyakit THT berdasarkan ge
 - Output penyakit dengan kecocokan tertinggi
 
 ## Cara Menjalankan
-```bash
 python main.py
